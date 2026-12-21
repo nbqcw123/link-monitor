@@ -1,25 +1,16 @@
 {
-  "generated_at": "2026-12-21T02:30:52.728335+00:00",
+  "generated_at": "2026-12-21T02:34:01.211628+00:00",
   "sources": [
     "https://raw.githubusercontent.com/laoma528/awesome-zhuiju-free/main/resources/resources.json"
   ],
   "discover_enabled": true,
-  "discover_candidates": 1,
+  "discover_candidates": 0,
   "source_errors": [],
-  "candidates": 1,
-  "added": 1,
+  "candidates": 0,
+  "added": 0,
   "by_origin": {
-    "discovered": 1,
+    "discovered": 0,
     "seed": 0
   },
-  "items": [
-    {
-      "id": "6-2932c3",
-      "name": "6",
-      "url": "https://6.180189.com/?source=json",
-      "category": "tvbox_config",
-      "status": "reachable",
-      "needs_verification": false
-    }
-  ]
+  "items": []
 }
