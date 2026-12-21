@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:22:42.451072+00:00",
+  "generated_at": "2026-12-21T02:30:51.435938+00:00",
   "method": "github-search + readme-extract",
   "stats": {
     "queries": 10,
@@ -166,20 +166,20 @@
       "discovered_from": "zhuzhuyule/juhe-subhub"
     },
     {
-      "name": "ghfast",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/xinyicang/xinyi-box/main/xinyi.json",
+      "name": "tvbox",
+      "url": "https://6.180189.com",
       "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 xinyicang/xinyi-box）",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/tvbox）",
       "summary_short": "TVBox 配置",
       "tags": [
         "TVBox 配置",
         "全网发现"
       ],
-      "discovered_from": "xinyicang/xinyi-box"
+      "discovered_from": "smallniangao/tvbox"
     },
     {
-      "name": "tvbox",
-      "url": "https://6.180189.com",
+      "name": "6",
+      "url": "https://6.180189.com/?source=json",
       "category": "tvbox_config",
       "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/tvbox）",
       "summary_short": "TVBox 配置",
