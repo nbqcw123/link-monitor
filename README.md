@@ -288,3 +288,9 @@ python3 scripts/set_admin_password.py --print-only                        # 只�
 
 以上改动均已推送到 GitHub 仓库，并由 GitHub Actions 重新检测、生成和发布。
 
+## 赞赏
+
+如果这个项目对你有帮助，欢迎赞赏（赞赏码来自 [mytv-android](https://github.com/yaoxieyoulei/mytv-android)）：
+
+![赞赏码](https://raw.githubusercontent.com/yaoxieyoulei/mytv-android/master/screenshots/mm_reward_qrcode.png)
+
