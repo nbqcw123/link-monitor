@@ -2,7 +2,7 @@
 
 照着 `awesome-zhuiju-free` 的机制搭的通用版：**数据驱动 → 每天自动检测 → 生成静态导航页 → 发布**。资源内容完全由你自己放（合法网站、自建服务、订阅源都行），项目只提供"检测+发布"的工程框架，零第三方依赖。
 
-> **推荐部署方式：飞牛 NAS 服务端（方式 A）**。数据和管理员口令都留在 NAS 本地，管理页登录后一键保存即可，不推送 GitHub、浏览器全程拿不到凭据。GitHub Pages 只用来给别人看；只有选择 GitHub Actions 部署时，才需要把更改提交到部署人自己的仓库。详见第五节。
+> **推荐部署方式：飞牛 NAS 服务端（方式 A）**。数据和管理员口令都留在 NAS 本地，管理页登录后一键保存即可，不推送 GitHub、浏览器全程拿不到凭据。公网展示可用 GitHub Pages 或 Cloudflare Pages；只有 Actions 静态部署才需要把更改提交到部署人自己的仓库。详见第五节。
 
 ## 一、它做了什么
 
@@ -16,7 +16,7 @@ scripts/check.py           ← 刷新 GitHub Star → 自动算评分 → 并发
 scripts/publish.py         ← 合并数据 + 检测结果 → index.html（静态导航页）
         │
         ▼
-GitHub Pages / NAS 静态服务器 ← 对外发布
+GitHub Pages / Cloudflare Pages / NAS 静态服务器 ← 对外发布
 ```
 
 和原项目一样的设计：检测脚本纯标准库、并发请求、超时重试、状态分级（`reachable`/`restricted`/`unreachable`），报告回写 + 静态页重新生成。
@@ -47,6 +47,7 @@ link-monitor/
 ├── run_daily.sh            # NAS 本地定时入口（不用容器时）
 ├── index.html              # 生成的静态发布页
 ├── admin.html              # 数据字段管理页（自动识别静态/服务端模式）
+├── _headers                # Cloudflare Pages 缓存与安全响应头
 └── README.md
 ```
 
@@ -162,6 +163,17 @@ docker compose up -d
 
 > 这种方式下 `/admin.html` 会退化为前端校验模式（页面里只有口令哈希，保存需要手填 PAT 把更改提交到**部署人自己的仓库**）。只有这种部署方式才需要推仓库；适合"给别人看"，不适合当自己的后台。
 
+### 方式 B+：Cloudflare Pages（公网展示）
+
+想用 Cloudflare 的全球 CDN，直接用 Pages 接同一个 GitHub 仓库即可，Actions 不用改：
+
+1. Cloudflare 控制台 → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**，选择 `nbqcw123/link-monitor`。
+2. 构建设置：Framework preset = **None**；Build command **留空**；Build output directory = **`.`**（仓库根目录）。
+3. 部署后得到 `https://<项目>.pages.dev`；在 **Custom domains** 绑定自己的域名，HTTPS 自动配置。
+4. 仓库根目录的 `_headers` 已让 `index.html` 不缓存旧状态，并加了基础安全响应头。
+
+Actions 每次把新 `index.html` 推到 `main`，Pages 会自动重新部署。GitHub Pages 可先保留，两个地址并存。
+
 ### 方式 C：NAS 纯静态（不推荐）
 
 1. 把目录放到 NAS，例如 `/vol1/1000/docker/link-monitor`
@@ -196,7 +208,7 @@ GitHub Actions 每天北京时间 09:00 依次执行：
 
 1. **全网发现**（`scripts/discover.py`）：按 10 个分类的关键词调用 GitHub 仓库搜索 API（**全网搜索，不限于任何单一上游**），从命中仓库的 homepage 与 README 中提取真实站点链接；经域名黑名单（CDN/徽章/示例站）、内容安全黑名单（政治/成人/博彩/恶意）与低星仓库过滤后，输出 `reports/discovered.json`。发现只产出候选，不直接入库。
 2. **爬虫补新**（`scripts/crawler.py`）：合并「种子源」与「全网发现」两类来源，按 URL 归一化去重并交错分配名额；候选逐个实测，只有能打开的才按原分类入库。种子源记为 `crawler`，全网发现记为 `discovered`。
-3. **检测与淘汰**（`scripts/check.py`）：检测全部资源、刷新 Star 评分；连续 5 天判定为「无法访问」的资源自动删除（同一天重复运行不重复计数）。
+3. **检测与淘汰**（`scripts/check.py`）：检测全部资源、刷新 Star 评分；识别 cdndefend / Cloudflare 等 WAF 挑战页（含非标准状态码 850/521/523 与 HTML 数字实体验证码页），简单 JS 质询会自动求解后重试；中文域名自动编码；检测端网络异常记为「待复核」不参与淘汰。只有连续 5 天明确判定为「无法访问」（如域名解析失败、持续 4xx/5xx 且无挑战特征）的资源才自动删除。
 4. **发布**（`scripts/publish.py`）：重新生成页面，打不开的资源排到各分类末尾。
 
 相关参数：
@@ -208,10 +220,11 @@ GitHub Actions 每天北京时间 09:00 依次执行：
 ## 七、状态说明
 
 发布页上每个资源卡片会显示检测状态和响应时间：
-- **可访问**（绿）：HTTP 2xx/3xx
-- **访问受限 / 需验证**（黄）：401/403/405/429、Cloudflare 人机验证、跳转登录页、证书异常——这些都说明站点还在，只是不能直接抓取，**不会**被当成打不开或计入淘汰
-- **无法访问**（红）：连接失败、超时、持续 4xx/5xx；连续 5 天如此会被自动删除
+- **可访问**（绿）：HTTP 2xx/3xx，或成功通过 WAF 挑战后拿到真实页面
+- **访问受限 / 需验证**（黄）：401/403/405/429、Cloudflare/CDN 挑战页、非标准状态码（850/521/523）、HTML 数字实体验证码页、跳转登录页、证书异常、检测端网络异常待复核——这些都说明站点还在或原因不明，**不会**被当成打不开或计入淘汰
+- **无法访问**（红）：域名解析失败、持续 4xx/5xx 且无挑战特征（如空 404）；连续 5 天如此会被自动删除
 - 打不开的资源会排到所属分类的最末尾
+- 页脚检测时间按**北京时间**显示
 
 ## 八、和原项目的差异
 
@@ -262,4 +275,16 @@ python3 scripts/set_admin_password.py --print-only                        # 只�
 | 复制 JSON | 复制到剪贴板 |
 
 > 静态模式的口令校验跑在浏览器里，能挡住随手访问，但**挡不住懂技术的人**——他们可以改 JS 直接调接口。真正的写权限在 PAT 上，所以静态模式务必用细粒度、仅本仓库可写的 token。想要真正安全的鉴权，用第五节的 NAS 服务端模式。
+
+## 十一、更新记录
+
+### 2026-12-21
+
+- 修复 WAF 误判：cdndefend 的非标准状态码 850 会返回 JS 质询页，脚本现在自动求解 Cookie 并重试，拿到真实状态；Cloudflare 521/523 与 HTML 数字实体形式的验证码页统一归为「需验证」。
+- 中文域名/路径自动做 IDNA 编码；请求改用浏览器 UA；域名解析失败判为「无法访问」，检测端网络异常改为「待复核」，不再误触发连续失败自动删除。
+- 清理资源描述中的「可访问」「可访问需梯子」等状态文案，状态只由卡片下方标签显示。
+- 页脚检测时间从 UTC 改为北京时间。
+- 新增 Cloudflare Pages 部署说明与 `_headers` 缓存配置。
+
+以上改动均已推送到 GitHub 仓库，并由 GitHub Actions 重新检测、生成和发布。
 
