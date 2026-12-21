@@ -133,7 +133,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1102ms)",
+        "notes": "自动检测通过 (HTTP 200, 1101ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -181,7 +181,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 293ms)",
+        "notes": "自动检测通过 (HTTP 200, 149ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -368,11 +368,11 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "active",
+        "status": "caution",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 268ms)",
-        "needs_verification": false,
+        "notes": "页面为验证/挑战页 (HTTP 403) (HTTP 403)",
+        "needs_verification": true,
         "fail_streak": 0
       },
       "source": {
@@ -465,7 +465,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 4025ms)",
+        "notes": "自动检测通过 (HTTP 200, 1133ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -604,11 +604,11 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "caution",
+        "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "页面为验证/挑战页 (HTTP 403) (HTTP 403)",
-        "needs_verification": true,
+        "notes": "自动检测通过 (HTTP 200, 58ms)",
+        "needs_verification": false,
         "fail_streak": 0
       },
       "source": {
@@ -748,7 +748,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 461ms)",
+        "notes": "自动检测通过 (HTTP 200, 344ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -795,7 +795,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 467ms)",
+        "notes": "自动检测通过 (HTTP 200, 392ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -842,7 +842,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 199ms)",
+        "notes": "自动检测通过 (HTTP 200, 135ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -889,7 +889,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 584ms)",
+        "notes": "自动检测通过 (HTTP 200, 569ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -983,7 +983,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 190ms)",
+        "notes": "自动检测通过 (HTTP 200, 154ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1030,7 +1030,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 303ms)",
+        "notes": "自动检测通过 (HTTP 200, 269ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1121,11 +1121,11 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "caution",
+        "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "检测端网络异常，待复核 (HTTP None)",
-        "needs_verification": true,
+        "notes": "自动检测通过 (HTTP 200, 737ms)",
+        "needs_verification": false,
         "fail_streak": 0
       },
       "source": {
@@ -1173,7 +1173,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 118ms)",
+        "notes": "自动检测通过 (HTTP 200, 63ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1221,7 +1221,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 5848ms)",
+        "notes": "自动检测通过 (HTTP 200, 1706ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1268,7 +1268,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 958ms)",
+        "notes": "自动检测通过 (HTTP 200, 900ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1316,7 +1316,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 2157ms)",
+        "notes": "自动检测通过 (HTTP 200, 1593ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1363,7 +1363,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 310ms)",
+        "notes": "自动检测通过 (HTTP 200, 543ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1423,7 +1423,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 88ms)",
+        "notes": "自动检测通过 (HTTP 200, 76ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1483,7 +1483,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 166ms)",
+        "notes": "自动检测通过 (HTTP 200, 71ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1541,7 +1541,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1113ms)",
+        "notes": "自动检测通过 (HTTP 200, 644ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1592,7 +1592,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 720ms)",
+        "notes": "自动检测通过 (HTTP 200, 627ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1644,7 +1644,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 293ms)",
+        "notes": "自动检测通过 (HTTP 200, 674ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1691,7 +1691,7 @@
         "status": "caution",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "页面为验证/挑战页 (HTTP 404) (HTTP 404)",
+        "notes": "检测端网络异常，待复核 (HTTP None)",
         "needs_verification": true,
         "fail_streak": 0
       },
@@ -1738,7 +1738,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 878ms)",
+        "notes": "自动检测通过 (HTTP 200, 938ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1785,7 +1785,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 204ms)",
+        "notes": "自动检测通过 (HTTP 200, 684ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1832,7 +1832,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 57ms)",
+        "notes": "自动检测通过 (HTTP 200, 34ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1879,7 +1879,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 358ms)",
+        "notes": "自动检测通过 (HTTP 200, 606ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1926,7 +1926,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1853ms)",
+        "notes": "自动检测通过 (HTTP 200, 1621ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -1973,7 +1973,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 504ms)",
+        "notes": "自动检测通过 (HTTP 200, 537ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2020,7 +2020,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 851ms)",
+        "notes": "自动检测通过 (HTTP 200, 523ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2068,7 +2068,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 767ms)",
+        "notes": "自动检测通过 (HTTP 200, 374ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2116,7 +2116,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 465ms)",
+        "notes": "自动检测通过 (HTTP 200, 474ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2164,7 +2164,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 121ms)",
+        "notes": "自动检测通过 (HTTP 200, 271ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2212,7 +2212,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1567ms)",
+        "notes": "自动检测通过 (HTTP 200, 1188ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2261,7 +2261,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1758ms)",
+        "notes": "自动检测通过 (HTTP 200, 1131ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2310,7 +2310,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 410ms)",
+        "notes": "自动检测通过 (HTTP 200, 343ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2358,7 +2358,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 153ms)",
+        "notes": "自动检测通过 (HTTP 200, 160ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2456,7 +2456,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 2549ms)",
+        "notes": "自动检测通过 (HTTP 200, 2677ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2504,7 +2504,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 506ms)",
+        "notes": "自动检测通过 (HTTP 200, 460ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2552,7 +2552,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 289ms)",
+        "notes": "自动检测通过 (HTTP 200, 276ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2600,7 +2600,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 2933ms)",
+        "notes": "自动检测通过 (HTTP 200, 1414ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2648,7 +2648,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 494ms)",
+        "notes": "自动检测通过 (HTTP 200, 712ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2696,7 +2696,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 275ms)",
+        "notes": "自动检测通过 (HTTP 200, 270ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2744,7 +2744,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 215ms)",
+        "notes": "自动检测通过 (HTTP 200, 226ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2792,7 +2792,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 2048ms)",
+        "notes": "自动检测通过 (HTTP 200, 1453ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2841,7 +2841,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 259ms)",
+        "notes": "自动检测通过 (HTTP 200, 97ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -2938,7 +2938,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 706ms)",
+        "notes": "自动检测通过 (HTTP 200, 755ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3036,7 +3036,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1222ms)",
+        "notes": "自动检测通过 (HTTP 200, 612ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3084,7 +3084,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 960ms)",
+        "notes": "自动检测通过 (HTTP 200, 1131ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3131,7 +3131,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 306ms)",
+        "notes": "自动检测通过 (HTTP 200, 165ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3178,7 +3178,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 273ms)",
+        "notes": "自动检测通过 (HTTP 200, 258ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3273,7 +3273,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 755ms)",
+        "notes": "自动检测通过 (HTTP 200, 1057ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3318,11 +3318,11 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "active",
+        "status": "caution",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 986ms)",
-        "needs_verification": false,
+        "notes": "检测端网络异常，待复核 (HTTP None)",
+        "needs_verification": true,
         "fail_streak": 0
       },
       "source": {
@@ -3369,7 +3369,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1527ms)",
+        "notes": "自动检测通过 (HTTP 200, 1697ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3417,7 +3417,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1510ms)",
+        "notes": "自动检测通过 (HTTP 200, 1656ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3560,7 +3560,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1024ms)",
+        "notes": "自动检测通过 (HTTP 200, 924ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3609,7 +3609,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 837ms)",
+        "notes": "自动检测通过 (HTTP 200, 896ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3657,7 +3657,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1012ms)",
+        "notes": "自动检测通过 (HTTP 200, 811ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3705,7 +3705,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 885ms)",
+        "notes": "自动检测通过 (HTTP 200, 893ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3753,7 +3753,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 435ms)",
+        "notes": "自动检测通过 (HTTP 200, 387ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3765,7 +3765,7 @@
       "featured_order": 1,
       "github": {
         "full_name": "mtvpls/MoonTVPlus",
-        "stars": 4035,
+        "stars": 4036,
         "pushed_at": "2026-12-02T12:23:02Z"
       },
       "scores_source": "github-stars"
@@ -3806,7 +3806,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 367ms)",
+        "notes": "自动检测通过 (HTTP 200, 355ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3818,7 +3818,7 @@
       "featured_order": 2,
       "github": {
         "full_name": "Hiram-Wong/zyfun",
-        "stars": 9246,
+        "stars": 9248,
         "pushed_at": "2026-06-25T14:11:54Z"
       },
       "scores_source": "github-stars"
@@ -3859,7 +3859,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 399ms)",
+        "notes": "自动检测通过 (HTTP 200, 370ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3871,7 +3871,7 @@
       "featured_order": 3,
       "github": {
         "full_name": "Guovin/iptv-api",
-        "stars": 26694,
+        "stars": 26698,
         "pushed_at": "2026-10-14T01:21:43Z"
       },
       "scores_source": "github-stars"
@@ -3912,7 +3912,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 37ms)",
+        "notes": "自动检测通过 (HTTP 200, 18ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3924,7 +3924,7 @@
       "featured_order": 4,
       "github": {
         "full_name": "iptv-org/iptv",
-        "stars": 147276,
+        "stars": 147287,
         "pushed_at": "2026-12-21T01:18:53Z"
       },
       "scores_source": "github-stars"
@@ -3965,7 +3965,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 484ms)",
+        "notes": "自动检测通过 (HTTP 200, 402ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -3977,7 +3977,7 @@
       "featured_order": 5,
       "github": {
         "full_name": "fish2018/pansou",
-        "stars": 15655,
+        "stars": 15660,
         "pushed_at": "2026-10-12T06:00:52Z"
       },
       "scores_source": "github-stars"
@@ -4018,7 +4018,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 378ms)",
+        "notes": "自动检测通过 (HTTP 200, 387ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4071,7 +4071,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 356ms)",
+        "notes": "自动检测通过 (HTTP 200, 416ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4124,7 +4124,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 373ms)",
+        "notes": "自动检测通过 (HTTP 200, 535ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4136,7 +4136,7 @@
       "featured_order": 8,
       "github": {
         "full_name": "open-ani/animeko",
-        "stars": 22714,
+        "stars": 22716,
         "pushed_at": "2026-12-13T07:45:26Z"
       },
       "scores_source": "github-stars"
@@ -4178,7 +4178,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 345ms)",
+        "notes": "自动检测通过 (HTTP 200, 409ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4190,8 +4190,8 @@
       "featured_order": 9,
       "github": {
         "full_name": "Predidit/Kazumi",
-        "stars": 46613,
-        "pushed_at": "2026-12-19T04:56:09Z"
+        "stars": 46625,
+        "pushed_at": "2026-12-21T06:02:14Z"
       },
       "scores_source": "github-stars"
     },
@@ -4232,7 +4232,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 395ms)",
+        "notes": "自动检测通过 (HTTP 200, 347ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4287,7 +4287,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 860ms)",
+        "notes": "自动检测通过 (HTTP 200, 601ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4299,7 +4299,7 @@
       "featured_order": 11,
       "github": {
         "full_name": "fish2018/webhtv",
-        "stars": 2049,
+        "stars": 2048,
         "pushed_at": "2026-12-20T16:01:19Z"
       },
       "scores_source": "github-stars"
@@ -4342,7 +4342,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 476ms)",
+        "notes": "自动检测通过 (HTTP 200, 441ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4355,7 +4355,7 @@
       "github": {
         "full_name": "Silent1566/webhtv",
         "stars": 900,
-        "pushed_at": "2026-12-20T16:05:14Z"
+        "pushed_at": "2026-12-21T05:00:19Z"
       },
       "scores_source": "github-stars"
     },
@@ -4393,7 +4393,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 465ms)",
+        "notes": "自动检测通过 (HTTP 200, 277ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4441,7 +4441,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 927ms)",
+        "notes": "自动检测通过 (HTTP 200, 629ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4491,7 +4491,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 496ms)",
+        "notes": "自动检测通过 (HTTP 200, 707ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4540,7 +4540,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 586ms)",
+        "notes": "自动检测通过 (HTTP 200, 646ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4591,7 +4591,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 282ms)",
+        "notes": "自动检测通过 (HTTP 200, 232ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4639,7 +4639,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 286ms)",
+        "notes": "自动检测通过 (HTTP 200, 359ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4730,7 +4730,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 616ms)",
+        "notes": "自动检测通过 (HTTP 200, 424ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4775,7 +4775,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 359ms)",
+        "notes": "自动检测通过 (HTTP 200, 384ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4829,7 +4829,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 386ms)",
+        "notes": "自动检测通过 (HTTP 200, 531ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4841,8 +4841,8 @@
       "featured_order": 14,
       "github": {
         "full_name": "FongMi/TV",
-        "stars": 11178,
-        "pushed_at": "2026-12-20T16:20:14Z"
+        "stars": 11179,
+        "pushed_at": "2026-12-21T06:40:15Z"
       },
       "scores_source": "github-stars"
     },
@@ -4883,7 +4883,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 780ms)",
+        "notes": "自动检测通过 (HTTP 200, 1107ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -4981,7 +4981,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 675ms)",
+        "notes": "自动检测通过 (HTTP 200, 660ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5167,7 +5167,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 760ms)",
+        "notes": "自动检测通过 (HTTP 200, 710ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5214,7 +5214,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 691ms)",
+        "notes": "自动检测通过 (HTTP 200, 757ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5309,7 +5309,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 2514ms)",
+        "notes": "自动检测通过 (HTTP 200, 2060ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5357,7 +5357,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 351ms)",
+        "notes": "自动检测通过 (HTTP 200, 822ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5404,7 +5404,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 495ms)",
+        "notes": "自动检测通过 (HTTP 200, 627ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5452,7 +5452,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 355ms)",
+        "notes": "自动检测通过 (HTTP 200, 1363ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5545,11 +5545,11 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "active",
+        "status": "caution",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1023ms)",
-        "needs_verification": false,
+        "notes": "HTTP 403 需验证/权限 (HTTP 403)",
+        "needs_verification": true,
         "fail_streak": 0
       },
       "source": {
@@ -5642,7 +5642,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 269ms)",
+        "notes": "自动检测通过 (HTTP 200, 205ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5692,7 +5692,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 357ms)",
+        "notes": "自动检测通过 (HTTP 200, 1719ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5744,7 +5744,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 418ms)",
+        "notes": "自动检测通过 (HTTP 200, 176ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5789,7 +5789,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 307ms)",
+        "notes": "自动检测通过 (HTTP 200, 245ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5834,7 +5834,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1905ms)",
+        "notes": "自动检测通过 (HTTP 200, 1600ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5879,7 +5879,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1815ms)",
+        "notes": "自动检测通过 (HTTP 200, 2425ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -5924,7 +5924,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 98ms)",
+        "notes": "自动检测通过 (HTTP 200, 43ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6061,7 +6061,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 683ms)",
+        "notes": "自动检测通过 (HTTP 200, 615ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6107,7 +6107,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 396ms)",
+        "notes": "自动检测通过 (HTTP 200, 1283ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6119,7 +6119,7 @@
       "github": {
         "full_name": "buhanzhe/NativeWasmTv",
         "stars": 648,
-        "pushed_at": "2026-12-18T09:52:06Z"
+        "pushed_at": "2026-12-21T03:44:18Z"
       },
       "scores_source": "github-stars"
     },
@@ -6159,7 +6159,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 326ms)",
+        "notes": "自动检测通过 (HTTP 200, 565ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6209,7 +6209,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 101ms)",
+        "notes": "自动检测通过 (HTTP 200, 66ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6295,7 +6295,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1152ms)",
+        "notes": "自动检测通过 (HTTP 200, 1168ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6484,7 +6484,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 296ms)",
+        "notes": "自动检测通过 (HTTP 200, 207ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6534,7 +6534,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 474ms)",
+        "notes": "自动检测通过 (HTTP 200, 646ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6585,7 +6585,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 746ms)",
+        "notes": "自动检测通过 (HTTP 200, 679ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6635,7 +6635,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 115ms)",
+        "notes": "自动检测通过 (HTTP 200, 48ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6684,7 +6684,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 746ms)",
+        "notes": "自动检测通过 (HTTP 200, 714ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6734,7 +6734,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 510ms)",
+        "notes": "自动检测通过 (HTTP 200, 716ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6788,7 +6788,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 877ms)",
+        "notes": "自动检测通过 (HTTP 200, 659ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6839,7 +6839,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1240ms)",
+        "notes": "自动检测通过 (HTTP 200, 1206ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6890,7 +6890,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1584ms)",
+        "notes": "自动检测通过 (HTTP 200, 1299ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6930,7 +6930,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 104ms)",
+        "notes": "自动检测通过 (HTTP 200, 72ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6970,7 +6970,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 351ms)",
+        "notes": "自动检测通过 (HTTP 200, 375ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -6982,8 +6982,8 @@
       "featured": false,
       "github": {
         "full_name": "upchr/meow",
-        "stars": 78,
-        "pushed_at": "2026-12-20T09:52:39Z"
+        "stars": 81,
+        "pushed_at": "2026-12-21T04:10:57Z"
       },
       "link_url": "https://github.com/upchr/meow",
       "enabled": true,
@@ -7024,7 +7024,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 501ms)",
+        "notes": "自动检测通过 (HTTP 200, 755ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7078,7 +7078,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 95ms)",
+        "notes": "自动检测通过 (HTTP 200, 70ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7122,7 +7122,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 833ms)",
+        "notes": "自动检测通过 (HTTP 200, 846ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7153,7 +7153,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 876ms)",
+        "notes": "自动检测通过 (HTTP 200, 797ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7184,7 +7184,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 899ms)",
+        "notes": "自动检测通过 (HTTP 200, 844ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7224,7 +7224,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1310ms)",
+        "notes": "自动检测通过 (HTTP 200, 1585ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7262,12 +7262,13 @@
         "source_url": "discover:helloqyg/MettShortOverseas"
       },
       "verification": {
-        "status": "active",
+        "status": "unreachable",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 2785ms)",
+        "notes": "无法访问 (HTTP 444)",
         "needs_verification": false,
-        "fail_streak": 0
+        "fail_streak": 1,
+        "last_fail_date": "2026-12-21"
       },
       "scores_source": "manual"
     },
@@ -7296,7 +7297,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 934ms)",
+        "notes": "自动检测通过 (HTTP 200, 852ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7327,7 +7328,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 190ms)",
+        "notes": "自动检测通过 (HTTP 200, 151ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7358,7 +7359,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 119ms)",
+        "notes": "自动检测通过 (HTTP 200, 58ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7398,7 +7399,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 753ms)",
+        "notes": "自动检测通过 (HTTP 200, 736ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7447,7 +7448,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 372ms)",
+        "notes": "自动检测通过 (HTTP 200, 941ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7487,7 +7488,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 280ms)",
+        "notes": "自动检测通过 (HTTP 200, 166ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7518,7 +7519,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 212ms)",
+        "notes": "自动检测通过 (HTTP 200, 70ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7558,7 +7559,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1165ms)",
+        "notes": "自动检测通过 (HTTP 200, 1133ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7603,7 +7604,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 1372ms)",
+        "notes": "自动检测通过 (HTTP 200, 2052ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7698,7 +7699,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 108ms)",
+        "notes": "自动检测通过 (HTTP 200, 89ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7729,7 +7730,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 238ms)",
+        "notes": "自动检测通过 (HTTP 200, 234ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7771,7 +7772,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 551ms)",
+        "notes": "自动检测通过 (HTTP 200, 492ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7811,7 +7812,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 706ms)",
+        "notes": "自动检测通过 (HTTP 200, 767ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7842,7 +7843,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 893ms)",
+        "notes": "自动检测通过 (HTTP 200, 999ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
@@ -7935,7 +7936,7 @@
         "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "自动检测通过 (HTTP 200, 306ms)",
+        "notes": "自动检测通过 (HTTP 200, 264ms)",
         "needs_verification": false,
         "fail_streak": 0
       },
