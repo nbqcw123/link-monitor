@@ -290,7 +290,7 @@ python3 scripts/set_admin_password.py --print-only                        # 只�
 
 ## 赞赏
 
-如果这个项目对你有帮助，欢迎赞赏（赞赏码来自 [mytv-android](https://github.com/yaoxieyoulei/mytv-android)）：
+如果这个项目对你有帮助，欢迎赞赏：
 
-![赞赏码](https://raw.githubusercontent.com/yaoxieyoulei/mytv-android/master/screenshots/mm_reward_qrcode.png)
+![赞赏码](img/reward_qrcode.jpg)
 
