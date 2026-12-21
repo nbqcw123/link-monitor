@@ -29,8 +29,12 @@ link-monitor/
 │   ├── resources.json      # 资源数据（你要改的就是这个）
 │   └── schema.json         # 字段结构定义
 ├── reports/
-│   └── availability.json   # 每日检测报告（自动生成）
+│   ├── availability.json   # 每日检测报告（自动生成）
+│   ├── crawl.json          # 爬虫入库记录（自动生成）
+│   └── discovered.json     # 全网发现候选（自动生成）
 ├── scripts/
+│   ├── discover.py         # 全网发现（GitHub 搜索 + README 提取）
+│   ├── crawler.py          # 爬虫（种子源 + 全网发现 → 检测入库）
 │   ├── check.py            # 检测脚本
 │   ├── publish.py          # 发布页生成脚本
 │   └── set_admin_password.py  # 设置管理员口令（静态页 / 服务端）
@@ -182,19 +186,24 @@ docker compose up -d
 | `CHECK_RETRIES` | 2 | 失败重试次数 |
 | `GH_TIMEOUT` | 10 | GitHub API 请求超时秒数 |
 | `GH_WORKERS` | 4 | GitHub API 并发数 |
-| `GITHUB_TOKEN` | 空 | 检测脚本拉 Star 元数据用；Actions 自动注入，NAS 服务端不再需要 |
+| `GITHUB_TOKEN` | 空 | 发现脚本全网搜索 + 检测脚本拉 Star 元数据用；Actions 自动注入，NAS 服务端不再需要 |
 | `SKIP_AVAILABILITY` | 0 | 设为 `1` 时只刷新 Star / 评分，不跑可用性检测，适合本地调试 |
 | `MAX_FAIL_STREAK` | 5 | 连续多少天无法访问后自动删除该资源 |
 
-### 每日自动流程（爬虫 + 检测 + 淘汰）
+### 每日自动流程（全网发现 + 爬虫 + 检测 + 淘汰）
 
 GitHub Actions 每天北京时间 09:00 依次执行：
 
-1. **爬虫补新**（`scripts/crawler.py`）：拉取上游数据源，按 URL 去重；新增候选逐个实测，只有能打开的才按原分类入库，来源记为 `crawler`。
-2. **检测与淘汰**（`scripts/check.py`）：检测全部资源、刷新 Star 评分；连续 5 天判定为「无法访问」的资源自动删除（同一天重复运行不重复计数）。
-3. **发布**（`scripts/publish.py`）：重新生成页面，打不开的资源排到各分类末尾。
+1. **全网发现**（`scripts/discover.py`）：按 10 个分类的关键词调用 GitHub 仓库搜索 API（**全网搜索，不限于任何单一上游**），从命中仓库的 homepage 与 README 中提取真实站点链接；经域名黑名单（CDN/徽章/示例站）、内容安全黑名单（政治/成人/博彩/恶意）与低星仓库过滤后，输出 `reports/discovered.json`。发现只产出候选，不直接入库。
+2. **爬虫补新**（`scripts/crawler.py`）：合并「种子源」与「全网发现」两类来源，按 URL 归一化去重并交错分配名额；候选逐个实测，只有能打开的才按原分类入库。种子源记为 `crawler`，全网发现记为 `discovered`。
+3. **检测与淘汰**（`scripts/check.py`）：检测全部资源、刷新 Star 评分；连续 5 天判定为「无法访问」的资源自动删除（同一天重复运行不重复计数）。
+4. **发布**（`scripts/publish.py`）：重新生成页面，打不开的资源排到各分类末尾。
 
-爬虫参数：`CRAWL_SOURCES`（逗号分隔的数据源，默认上游 `awesome-zhuiju-free`）、`CRAWL_MAX_NEW`（每天最多新增 10 条）、`CRAWL_WORKERS`、`CRAWL_TIMEOUT`、`CRAWL_PROXY`（可选代理）。详情见 `reports/crawl.json`。
+相关参数：
+- 全网发现：`DISCOVER_PER_QUERY`（每关键词取前 N 个仓库，默认 8）、`DISCOVER_MIN_STARS`（最低星数，默认 3）、`DISCOVER_MAX_PER_CAT`（每类最多候选，默认 8）、`DISCOVER_LINKS_PER_REPO`（每仓库最多提取链接数，默认 4）、`DISCOVER_DELAY`（请求间隔，默认 0.6 秒）、`GITHUB_TOKEN`（提高搜索 API 配额，Actions 自动注入）。
+- 爬虫：`CRAWL_SOURCES`（逗号分隔的种子源，默认上游 `awesome-zhuiju-free`）、`CRAWL_DISCOVER`（是否读取全网发现结果，默认 1）、`CRAWL_MAX_NEW`（每天最多新增 10 条）、`CRAWL_WORKERS`、`CRAWL_TIMEOUT`、`CRAWL_PROXY`（可选代理）。
+
+发现明细见 `reports/discovered.json`，入库明细见 `reports/crawl.json`。若要关闭全网发现、只保留种子源，把 `CRAWL_DISCOVER` 设为 `0`，或删除/清空 `reports/discovered.json`。
 
 ## 七、状态说明
 

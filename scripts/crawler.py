@@ -31,11 +31,14 @@ from publish import CATEGORY_NAMES  # noqa: E402
 RES_PATH = os.path.join(ROOT, "resources", "resources.json")
 CRAWL_REPORT = os.path.join(ROOT, "reports", "crawl.json")
 
-# 逗号分隔的多个数据源；支持 http(s) / file:// / 本地路径
+# 逗号分隔的多个种子源；支持 http(s) / file:// / 本地路径
+# 注意：这里只是"种子源"（结构化的 resources.json）；全网发现走 discover.py。
 SOURCES = [s.strip() for s in os.getenv(
     "CRAWL_SOURCES",
     "https://raw.githubusercontent.com/laoma528/awesome-zhuiju-free/main/resources/resources.json",
 ).split(",") if s.strip()]
+DISCOVER_PATH = os.path.join(ROOT, "reports", "discovered.json")
+ENABLE_DISCOVER = os.getenv("CRAWL_DISCOVER", "1") == "1"   # 是否读取全网发现结果
 MAX_NEW = int(os.getenv("CRAWL_MAX_NEW", "10"))
 WORKERS = int(os.getenv("CRAWL_WORKERS", "6"))
 TIMEOUT = float(os.getenv("CRAWL_TIMEOUT", "20"))
@@ -124,8 +127,11 @@ def parse_source(text, source_url):
     return items
 
 
-def build_candidate(item, source_url, existing_urls, used_ids, today):
-    """把上游条目转成符合本仓库 schema 的候选；返回 None 表示跳过。"""
+def build_candidate(item, source_url, existing_urls, used_ids, today,
+                    origin="seed"):
+    """把候选条目转成符合本仓库 schema 的记录；返回 None 表示跳过。
+    origin: seed=种子源 / discovered=全网发现。
+    """
     url = (item.get("url") or item.get("link_url") or "").strip()
     name = (item.get("name") or "").strip()
     cat = item.get("category") or "other"
@@ -148,7 +154,7 @@ def build_candidate(item, source_url, existing_urls, used_ids, today):
         "featured": False,
         "scores_locked": True,  # 上游手填评分不被 Star 自动覆盖
         "source": {
-            "submitted_by": "crawler",
+            "submitted_by": "discovered" if origin == "discovered" else "crawler",
             "added_at": today,
             "source_url": source_url,
         },
@@ -187,12 +193,49 @@ def main():
             if not key or key in seen:
                 continue
             seen.add(key)
-            cand = build_candidate(item, src, existing_urls, used_ids, today)
+            cand = build_candidate(item, src, existing_urls, used_ids, today,
+                                   origin="seed")
             if cand:
                 candidates.append(cand)
 
-    print("去重后候选 %d 条，最多新增 %d 条" % (len(candidates), MAX_NEW))
-    candidates = candidates[:MAX_NEW]
+    # 全网发现结果（discover.py 产出），与种子源一起去重
+    discovered_count = 0
+    if ENABLE_DISCOVER and os.path.isfile(DISCOVER_PATH):
+        try:
+            with open(DISCOVER_PATH, encoding="utf-8") as f:
+                discovered = json.load(f)
+            ditems = discovered.get("resources", [])
+            print("全网发现源：读取 %d 条" % len(ditems))
+            for item in ditems:
+                key = norm_url(item.get("url") or item.get("link_url") or "")
+                if not key or key in seen:
+                    continue
+                seen.add(key)
+                src = "discover:" + str(item.get("discovered_from") or "github")
+                cand = build_candidate(item, src, existing_urls, used_ids, today,
+                                       origin="discovered")
+                if cand:
+                    candidates.append(cand)
+                    discovered_count += 1
+        except Exception as exc:  # noqa: BLE001
+            print("  [WARN] 全网发现源读取失败: %s" % str(exc)[:100])
+    elif ENABLE_DISCOVER:
+        print("  [WARN] 未找到 %s，跳过全网发现（可先运行 discover.py）" % DISCOVER_PATH)
+
+    print("去重后候选 %d 条（其中全网发现 %d 条），最多新增 %d 条"
+          % (len(candidates), discovered_count, MAX_NEW))
+    # 交错选取：种子源与全网发现各占一半名额，避免某一类来源独占
+    seed_pool = [c for c in candidates
+                 if c["source"]["submitted_by"] == "crawler"]
+    disc_pool = [c for c in candidates
+                 if c["source"]["submitted_by"] == "discovered"]
+    interleaved = []
+    for i in range(max(len(seed_pool), len(disc_pool))):
+        if i < len(seed_pool):
+            interleaved.append(seed_pool[i])
+        if i < len(disc_pool):
+            interleaved.append(disc_pool[i])
+    candidates = interleaved[:MAX_NEW]
 
     accepted = []
     if candidates:
@@ -230,9 +273,17 @@ def main():
     report = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "sources": SOURCES,
+        "discover_enabled": ENABLE_DISCOVER,
+        "discover_candidates": discovered_count,
         "source_errors": source_errors,
         "candidates": len(candidates),
         "added": len(accepted),
+        "by_origin": {
+            "discovered": sum(1 for c, _ in accepted
+                              if c["source"]["submitted_by"] == "discovered"),
+            "seed": sum(1 for c, _ in accepted
+                        if c["source"]["submitted_by"] == "crawler"),
+        },
         "items": [
             {"id": c["id"], "name": c["name"], "url": c["url"], "category": c["category"],
              "status": r["status"], "needs_verification": bool(r.get("needs_verification"))}

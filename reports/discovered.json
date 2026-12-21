@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-12-21T01:51:46.062173+00:00",
+  "method": "github-search + readme-extract",
+  "stats": {
+    "queries": 10,
+    "repos_seen": 70,
+    "repos_scanned": 29,
+    "links_extracted": 20,
+    "blocked": 259
+  },
+  "resources": [
+    {
+      "name": "网友汇总的免费电影在线看",
+      "url": "https://appxiazai.pages.dev/",
+      "category": "online_video",
+      "summary": "在线影视站 · 全网发现（来源仓库 z-libraryttg/dianyingwangzhan）",
+      "summary_short": "在线影视站",
+      "tags": [
+        "在线影视站",
+        "全网发现"
+      ],
+      "discovered_from": "z-libraryttg/dianyingwangzhan"
+    },
+    {
+      "name": "奈飞工厂",
+      "url": "https://netflixgc.2rdh.com/",
+      "category": "online_video",
+      "summary": "在线影视站 · 全网发现（来源仓库 z-libraryttg/dianyingwangzhan）",
+      "summary_short": "在线影视站",
+      "tags": [
+        "在线影视站",
+        "全网发现"
+      ],
+      "discovered_from": "z-libraryttg/dianyingwangzhan"
+    },
+    {
+      "name": "低端影视",
+      "url": "https://diduanyingshi.hezidh.com/",
+      "category": "online_video",
+      "summary": "在线影视站 · 全网发现（来源仓库 z-libraryttg/dianyingwangzhan）",
+      "summary_short": "在线影视站",
+      "tags": [
+        "在线影视站",
+        "全网发现"
+      ],
+      "discovered_from": "z-libraryttg/dianyingwangzhan"
+    },
+    {
+      "name": "缘觉影视",
+      "url": "https://yjys.ggonav.com/",
+      "category": "online_video",
+      "summary": "在线影视站 · 全网发现（来源仓库 z-libraryttg/dianyingwangzhan）",
+      "summary_short": "在线影视站",
+      "tags": [
+        "在线影视站",
+        "全网发现"
+      ],
+      "discovered_from": "z-libraryttg/dianyingwangzhan"
+    },
+    {
+      "name": "MettShortOverseas",
+      "url": "https://product.nymaite.cn",
+      "category": "video_app",
+      "summary": "影视 App · 全网发现（来源仓库 helloqyg/MettShortOverseas）",
+      "summary_short": "影视 App",
+      "tags": [
+        "影视 App",
+        "全网发现"
+      ],
+      "discovered_from": "helloqyg/MettShortOverseas"
+    },
+    {
+      "name": "video",
+      "url": "http://video.nymaite.cn/h5",
+      "category": "video_app",
+      "summary": "影视 App · 全网发现（来源仓库 helloqyg/MettShortOverseas）",
+      "summary_short": "影视 App",
+      "tags": [
+        "影视 App",
+        "全网发现"
+      ],
+      "discovered_from": "helloqyg/MettShortOverseas"
+    },
+    {
+      "name": "awesome-zhuiju-free",
+      "url": "https://zhuiju.me",
+      "category": "video_app",
+      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
+      "summary_short": "影视 App",
+      "tags": [
+        "影视 App",
+        "全网发现"
+      ],
+      "discovered_from": "laoma528/awesome-zhuiju-free"
+    },
+    {
+      "name": "zoe",
+      "url": "https://zoe.im/tvbox/tvbox.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 jiusanzhou/tvbox）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "jiusanzhou/tvbox"
+    },
+    {
+      "name": "zoe",
+      "url": "https://zoe.im/tvbox/",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 jiusanzhou/tvbox）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "jiusanzhou/tvbox"
+    },
+    {
+      "name": "ofind",
+      "url": "https://ofind.cn/juhe-subhub/merged.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "ofind",
+      "url": "https://ofind.cn/juhe-subhub/merged-manual.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "clun",
+      "url": "https://clun.top/box.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "pandown",
+      "url": "http://pandown.pro/tvbox/tvbox.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "tvbox",
+      "url": "https://6.180189.com",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/tvbox）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "smallniangao/tvbox"
+    },
+    {
+      "name": "6",
+      "url": "https://6.180189.com/?source=json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/tvbox）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "smallniangao/tvbox"
+    },
+    {
+      "name": "pansou",
+      "url": "https://so.252035.xyz/",
+      "category": "cloud_search",
+      "summary": "网盘搜索 · 全网发现（来源仓库 fish2018/pansou）",
+      "summary_short": "网盘搜索",
+      "tags": [
+        "网盘搜索",
+        "全网发现"
+      ],
+      "discovered_from": "fish2018/pansou"
+    },
+    {
+      "name": "bilibili-subtitle",
+      "url": "https://www.bibijun.cc",
+      "category": "subtitles",
+      "summary": "字幕工具 · 全网发现（来源仓库 IndieKKY/bilibili-subtitle）",
+      "summary_short": "字幕工具",
+      "tags": [
+        "字幕工具",
+        "全网发现"
+      ],
+      "discovered_from": "IndieKKY/bilibili-subtitle"
+    },
+    {
+      "name": "sleele",
+      "url": "https://sleele.com/2021/06/25/docker-chinesesubfinder-中文字幕自动下载/",
+      "category": "subtitles",
+      "summary": "字幕工具 · 全网发现（来源仓库 ChineseSubFinder/ChineseSubFinder）",
+      "summary_short": "字幕工具",
+      "tags": [
+        "字幕工具",
+        "全网发现"
+      ],
+      "discovered_from": "ChineseSubFinder/ChineseSubFinder"
+    },
+    {
+      "name": "网易云音乐网页版",
+      "url": "http://music.163.com/#",
+      "category": "music",
+      "summary": "音乐网站 · 全网发现（来源仓库 atlas-comstock/NeteaseCloudMusicFlac）",
+      "summary_short": "音乐网站",
+      "tags": [
+        "音乐网站",
+        "全网发现"
+      ],
+      "discovered_from": "atlas-comstock/NeteaseCloudMusicFlac"
+    }
+  ]
+}

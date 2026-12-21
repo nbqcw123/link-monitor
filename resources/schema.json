@@ -77,9 +77,9 @@
           "source": {
             "type": "object",
             "properties": {
-              "submitted_by": { "type": "string", "description": "crawler 表示由每日爬虫自动抓取" },
+              "submitted_by": { "type": "string", "description": "crawler=种子源抓取 / discovered=全网发现 / admin=手工添加" },
               "added_at": { "type": "string" },
-              "source_url": { "type": "string", "description": "爬虫抓取来源地址" }
+              "source_url": { "type": "string", "description": "抓取来源地址；全网发现为 discover:仓库名" }
             }
           },
           "github": {

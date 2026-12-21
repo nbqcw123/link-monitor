@@ -30,11 +30,21 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Crawl new resources from upstream
+      - name: Discover resources across the web
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DISCOVER_PER_QUERY: "8"
+          DISCOVER_MIN_STARS: "3"
+          DISCOVER_MAX_PER_CAT: "8"
+          DISCOVER_DELAY: "0.7"
+        run: python3 scripts/discover.py
+
+      - name: Crawl new resources (seed sources + discovered)
         env:
           CRAWL_TIMEOUT: "20"
           CRAWL_WORKERS: "6"
           CRAWL_MAX_NEW: "10"
+          CRAWL_DISCOVER: "1"
         run: python3 scripts/crawler.py
 
       - name: Check availability, refresh scores and retire dead links
@@ -60,7 +70,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add resources/resources.json reports/availability.json reports/crawl.json index.html
+          git add resources/resources.json reports/availability.json reports/crawl.json reports/discovered.json index.html
           git diff --cached --quiet && exit 0
           git commit -m "chore: daily availability check"
           git push
