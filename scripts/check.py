@@ -8,6 +8,8 @@ import json
 import math
 import re
 import ssl
+import html
+import socket
 import hashlib
 import time
 import urllib.request
@@ -157,6 +159,8 @@ CHALLENGE_MARKERS = (
     "attention required", "web server is down", "error 521", "error 523",
     "访问验证", "人机验证", "安全检查", "滑动验证", "请开启 javascript",
     "正在验证", "验证浏览器", "请稍候", " anti bot",
+    "验证码不能为空", "网站防火墙", "网站访问认证页面", "请输入验证码后继续访问",
+    "security_verify_", "yunsuo",
 )
 # 非标准 HTTP 状态码（如 850）多见于 WAF 自定义拦截响应，不能当成站点死亡
 CDN_WAF_CODES = (520, 521, 522, 523, 524, 525, 526, 527, 850)
@@ -170,7 +174,8 @@ def _read_body(resp, limit=8192):
         return ""
     ct = ((getattr(resp, "headers", None) or {}).get("Content-Type") or "").lower()
     charset = "gbk" if ("gb2312" in ct or "gbk" in ct) else "utf-8"
-    return raw.decode(charset, "ignore")
+    # 有些 WAF 把中文提示写成 HTML 数字实体，先反转义才能识别验证码特征
+    return html.unescape(raw.decode(charset, "ignore"))
 
 
 def classify_response(code, final_url, body, source_url):
@@ -256,8 +261,15 @@ def check_one(res):
                                needs_verify, note, None)
             last_err = note
         except Exception as e:
-            # urllib 常把 ssl.SSLError 包在 URLError 里，证书问题不代表站点打不开
+            # 域名解析失败是明确的可访问性故障，不能当成检测端网络波动
             reason = getattr(e, "reason", None)
+            msg = str(reason or e)
+            if isinstance(reason, socket.gaierror) or any(
+                k in msg for k in ("getaddrinfo failed", "Name or service not known", "[Errno -2]")
+            ):
+                return _result(res, "unreachable", None, None, started, checked_at, attempt,
+                               False, "域名解析失败", msg[:120])
+            # urllib 常把 ssl.SSLError 包在 URLError 里，证书问题不代表站点打不开
             if isinstance(reason, ssl.SSLError) or isinstance(e, ssl.SSLError):
                 return _result(res, "restricted", None, None, started, checked_at, attempt,
                                True, "证书异常，需人工确认", str(reason or e)[:120])
