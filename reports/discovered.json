@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:52:45.532755+00:00",
+  "generated_at": "2026-12-21T02:02:22.785619+00:00",
   "method": "github-search + readme-extract",
   "stats": {
     "queries": 10,
@@ -58,6 +58,18 @@
       "discovered_from": "z-libraryttg/dianyingwangzhan"
     },
     {
+      "name": "awesome-zhuiju-free",
+      "url": "https://zhuiju.me",
+      "category": "video_app",
+      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
+      "summary_short": "影视 App",
+      "tags": [
+        "影视 App",
+        "全网发现"
+      ],
+      "discovered_from": "laoma528/awesome-zhuiju-free"
+    },
+    {
       "name": "MettShortOverseas",
       "url": "https://product.nymaite.cn",
       "category": "video_app",
@@ -80,18 +92,6 @@
         "全网发现"
       ],
       "discovered_from": "helloqyg/MettShortOverseas"
-    },
-    {
-      "name": "awesome-zhuiju-free",
-      "url": "https://zhuiju.me",
-      "category": "video_app",
-      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
-      "summary_short": "影视 App",
-      "tags": [
-        "影视 App",
-        "全网发现"
-      ],
-      "discovered_from": "laoma528/awesome-zhuiju-free"
     },
     {
       "name": "zoe",
@@ -202,18 +202,6 @@
       "discovered_from": "fish2018/pansou"
     },
     {
-      "name": "bilibili-subtitle",
-      "url": "https://www.bibijun.cc",
-      "category": "subtitles",
-      "summary": "字幕工具 · 全网发现（来源仓库 IndieKKY/bilibili-subtitle）",
-      "summary_short": "字幕工具",
-      "tags": [
-        "字幕工具",
-        "全网发现"
-      ],
-      "discovered_from": "IndieKKY/bilibili-subtitle"
-    },
-    {
       "name": "sleele",
       "url": "https://sleele.com/2021/06/25/docker-chinesesubfinder-中文字幕自动下载/",
       "category": "subtitles",
@@ -224,6 +212,18 @@
         "全网发现"
       ],
       "discovered_from": "ChineseSubFinder/ChineseSubFinder"
+    },
+    {
+      "name": "bilibili-subtitle",
+      "url": "https://www.bibijun.cc",
+      "category": "subtitles",
+      "summary": "字幕工具 · 全网发现（来源仓库 IndieKKY/bilibili-subtitle）",
+      "summary_short": "字幕工具",
+      "tags": [
+        "字幕工具",
+        "全网发现"
+      ],
+      "discovered_from": "IndieKKY/bilibili-subtitle"
     },
     {
       "name": "网易云音乐网页版",
