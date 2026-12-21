@@ -7,7 +7,7 @@
 import os
 import json
 import html
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES_PATH = os.path.join(ROOT, "resources", "resources.json")
@@ -79,7 +79,10 @@ def main():
     gen = report.get("generated_at")
     if gen:
         try:
-            gen_disp = datetime.fromisoformat(gen.replace("Z", "+00:00")).strftime("%Y-%m-%d %H:%M UTC")
+            gen_dt = datetime.fromisoformat(gen.replace("Z", "+00:00"))
+            if gen_dt.tzinfo is None:
+                gen_dt = gen_dt.replace(tzinfo=timezone.utc)
+            gen_disp = gen_dt.astimezone(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M 北京时间")
         except Exception:
             gen_disp = gen
     else:
