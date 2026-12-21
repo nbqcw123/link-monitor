@@ -127,13 +127,24 @@ def _read_body(resp, limit=8192):
 
 
 def classify_response(code, final_url, body, source_url):
-    """返回 (status, needs_verification, note)。需要验证一律归 restricted。"""
+    """返回 (status, needs_verification, note)。需要验证一律归 restricted。
+
+    关键：验证码/挑战页特征优先于状态码判断。部分站点（如套 WAF 的影视站）
+    会用 521/523 等非标准状态码返回一段 JS 验证码挑战，浏览器能正常过验证，
+    但状态码看着像"源站挂了"——这类必须判为需验证，不能误杀成打不开。
+    """
     low = (body or "").lower()
+    # 1) 验证码/挑战特征：无论状态码是多少，都说明站点活着、只是要过验证
+    if any(m in low for m in CHALLENGE_MARKERS):
+        return "restricted", True, "页面为验证/挑战页 (HTTP %s)" % code
+    # 2) 明确的需验证状态码
     if code in NEEDS_VERIFY_CODES:
         return "restricted", True, "HTTP %s 需验证/权限" % code
+    # 3) 5xx 且带 WAF 质询 Cookie/JS 跳转特征（body 很短且含 captcha 字样）
+    if code is not None and code >= 500 and body and len(body) < 4000:
+        if "captcha" in low or "waf" in low or "challenge" in low:
+            return "restricted", True, "WAF 验证拦截 (HTTP %s)" % code
     if code is not None and 200 <= code < 400:
-        if any(m in low for m in CHALLENGE_MARKERS):
-            return "restricted", True, "页面为验证/挑战页"
         if final_url and source_url and final_url.rstrip("/") != source_url.rstrip("/"):
             if any(m in low for m in LOGIN_MARKERS) and len(body or "") < 20000:
                 return "restricted", True, "跳转登录/验证页"

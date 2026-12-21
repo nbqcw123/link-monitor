@@ -273,13 +273,12 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "unreachable",
+        "status": "caution",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "无法访问 (HTTP 404)",
-        "needs_verification": false,
-        "fail_streak": 1,
-        "last_fail_date": "2026-12-21"
+        "notes": "证书异常，需人工确认 (HTTP None)",
+        "needs_verification": true,
+        "fail_streak": 0
       },
       "source": {
         "submitted_by": "maintainer",
@@ -509,13 +508,12 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "unreachable",
+        "status": "caution",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "无法访问 (HTTP 521)",
-        "needs_verification": false,
-        "fail_streak": 1,
-        "last_fail_date": "2026-12-21"
+        "notes": "页面为验证/挑战页 (HTTP 521)",
+        "needs_verification": true,
+        "fail_streak": 0
       },
       "source": {
         "submitted_by": "maintainer",
@@ -1321,7 +1319,7 @@
         "status": "unreachable",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "无法访问 (HTTP 850)",
+        "notes": "无法访问 (网络错误)",
         "needs_verification": false,
         "fail_streak": 1,
         "last_fail_date": "2026-12-21"
@@ -5513,13 +5511,12 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "unreachable",
+        "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "无法访问 (网络错误)",
+        "notes": "自动检测通过 (HTTP 200, 222ms)",
         "needs_verification": false,
-        "fail_streak": 1,
-        "last_fail_date": "2026-12-21"
+        "fail_streak": 0
       },
       "source": {
         "submitted_by": "maintainer",
@@ -5608,13 +5605,12 @@
         "payment": "unknown"
       },
       "verification": {
-        "status": "unreachable",
+        "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "无法访问 (网络错误)",
+        "notes": "自动检测通过 (HTTP 200, 204ms)",
         "needs_verification": false,
-        "fail_streak": 1,
-        "last_fail_date": "2026-12-21"
+        "fail_streak": 0
       },
       "source": {
         "submitted_by": "maintainer",
@@ -6357,13 +6353,12 @@
         "copyright": "unknown"
       },
       "verification": {
-        "status": "unreachable",
+        "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "无法访问 (网络错误)",
+        "notes": "自动检测通过 (HTTP 200, 466ms)",
         "needs_verification": false,
-        "fail_streak": 1,
-        "last_fail_date": "2026-12-21"
+        "fail_streak": 0
       },
       "source": {
         "submitted_by": "admin",
@@ -6404,13 +6399,12 @@
         "copyright": "unknown"
       },
       "verification": {
-        "status": "unreachable",
+        "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "无法访问 (网络错误)",
+        "notes": "自动检测通过 (HTTP 200, 306ms)",
         "needs_verification": false,
-        "fail_streak": 1,
-        "last_fail_date": "2026-12-21"
+        "fail_streak": 0
       },
       "source": {
         "submitted_by": "admin",
@@ -6451,13 +6445,12 @@
         "copyright": "unknown"
       },
       "verification": {
-        "status": "unreachable",
+        "status": "active",
         "last_checked": "2026-12-21",
         "method": "auto",
-        "notes": "无法访问 (网络错误)",
+        "notes": "自动检测通过 (HTTP 200, 570ms)",
         "needs_verification": false,
-        "fail_streak": 1,
-        "last_fail_date": "2026-12-21"
+        "fail_streak": 0
       },
       "source": {
         "submitted_by": "admin",
