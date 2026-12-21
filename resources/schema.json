@@ -68,14 +68,18 @@
               "status": { "type": "string", "enum": ["active", "caution", "removed", "unreachable"] },
               "last_checked": { "type": "string" },
               "method": { "type": "string", "enum": ["auto", "manual"] },
-              "notes": { "type": "string" }
+              "notes": { "type": "string" },
+              "needs_verification": { "type": "boolean", "description": "需登录/人机验证/证书异常，不算打不开" },
+              "fail_streak": { "type": "integer", "description": "连续检测为 unreachable 的自然日天数" },
+              "last_fail_date": { "type": "string", "description": "最近一次判为不可用的日期 YYYY-MM-DD" }
             }
           },
           "source": {
             "type": "object",
             "properties": {
-              "submitted_by": { "type": "string" },
-              "added_at": { "type": "string" }
+              "submitted_by": { "type": "string", "description": "crawler 表示由每日爬虫自动抓取" },
+              "added_at": { "type": "string" },
+              "source_url": { "type": "string", "description": "爬虫抓取来源地址" }
             }
           },
           "github": {

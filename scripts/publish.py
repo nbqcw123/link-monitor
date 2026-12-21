@@ -41,6 +41,8 @@ STATUS_META = {
     "unreachable": ("无法访问", "#d54941", "#fef0ef"),
     "unknown": ("未检测", "#8c8c8c", "#f5f5f5"),
 }
+# 展示排序：正常的在前，需验证居中，打不开/未检测沉到分类末尾
+STATUS_RANK = {"reachable": 0, "restricted": 1, "unknown": 2, "unreachable": 3}
 E = html.escape
 
 
@@ -156,6 +158,11 @@ __PEND__
     head = (head.replace("__GEN__", E(gen_disp)).replace("__TOTAL__", str(total))
             .replace("__OK__", str(ok)).replace("__BAD__", str(bad)).replace("__PEND__", pend_html))
 
+    # 每个分类内按状态排序：打不开的排最后；同级保持原顺序
+    for cat in groups:
+        groups[cat].sort(key=lambda r: STATUS_RANK.get(
+            (status_by_id.get(r["id"]) or {}).get("status", "unknown"), 2))
+
     cats_sorted = sorted(groups, key=lambda c: (-len(groups[c]), c))
 
     # 顶部分类标签栏：点击切换显示，默认第一个分类
@@ -179,6 +186,8 @@ __PEND__
             st = status_by_id.get(r["id"], {})
             status = st.get("status", "unknown")
             label, fg, bg = STATUS_META.get(status, STATUS_META["unknown"])
+            if st.get("needs_verification"):
+                label = "需验证"
             ms = st.get("response_ms")
             ms_txt = "%dms" % ms if ms is not None else "-"
             dim = " dim" if status in ("unreachable", "unknown") else ""
