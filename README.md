@@ -290,8 +290,6 @@ python3 scripts/set_admin_password.py --print-only                        # 只�
 
 ## 赞赏
 
-如果这个项目对你有帮助，欢迎赞赏：
-
 <div align="center">
   <img src="img/reward_qrcode.jpg" alt="赞赏码" width="240" />
 </div>
