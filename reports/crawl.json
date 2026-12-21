@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-21T02:02:24.472616+00:00",
+  "generated_at": "2026-12-21T02:23:06.940377+00:00",
   "sources": [
     "https://raw.githubusercontent.com/laoma528/awesome-zhuiju-free/main/resources/resources.json"
   ],
   "discover_enabled": true,
-  "discover_candidates": 14,
+  "discover_candidates": 8,
   "source_errors": [],
-  "candidates": 10,
+  "candidates": 9,
   "added": 9,
   "by_origin": {
-    "discovered": 6,
-    "seed": 3
+    "discovered": 8,
+    "seed": 1
   },
   "items": [
     {
-      "id": "awesome-zhuiju-free-181632",
-      "name": "awesome-zhuiju-free",
-      "url": "https://zhuiju.me",
-      "category": "video_app",
-      "status": "reachable",
-      "needs_verification": false
+      "id": "ghfast-a149a1",
+      "name": "ghfast",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/xinyicang/xinyi-box/main/xinyi.json",
+      "category": "tvbox_config",
+      "status": "restricted",
+      "needs_verification": true
     },
     {
-      "id": "zoe-fa28b2",
-      "name": "zoe",
-      "url": "https://zoe.im/tvbox/tvbox.json",
+      "id": "bilibili-subtitle-31c78a",
+      "name": "bilibili-subtitle",
+      "url": "https://www.bibijun.cc",
+      "category": "subtitles",
+      "status": "restricted",
+      "needs_verification": true
+    },
+    {
+      "id": "clun-9a03a6",
+      "name": "clun",
+      "url": "https://clun.top/box.json",
       "category": "tvbox_config",
       "status": "reachable",
       "needs_verification": false
     },
     {
-      "id": "zoe-7ec1e9",
-      "name": "zoe",
-      "url": "https://zoe.im/tvbox/",
+      "id": "tvbox-26c894",
+      "name": "tvbox",
+      "url": "https://6.180189.com",
       "category": "tvbox_config",
       "status": "reachable",
       "needs_verification": false
     },
     {
-      "id": "site-41bfb5",
-      "name": "剧小满",
-      "url": "https://juxiaoman.com/",
-      "category": "online_video",
+      "id": "site-6aebf3",
+      "name": "肥猫",
+      "url": "http://肥猫.net/tv",
+      "category": "subscription",
       "status": "reachable",
       "needs_verification": false
     },
     {
-      "id": "site-2dff04",
-      "name": "映像星球",
-      "url": "https://www.yxxq25.cc/",
-      "category": "online_video",
+      "id": "pansou-b1e205",
+      "name": "pansou",
+      "url": "https://so.252035.xyz/",
+      "category": "cloud_search",
       "status": "reachable",
       "needs_verification": false
     },
     {
-      "id": "ofind-bc069d",
-      "name": "ofind",
-      "url": "https://ofind.cn/juhe-subhub/merged.json",
+      "id": "sleele-667eb4",
+      "name": "sleele",
+      "url": "https://sleele.com/2021/06/25/docker-chinesesubfinder-中文字幕自动下载/",
+      "category": "subtitles",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "site-d08632",
+      "name": "网易云音乐网页版",
+      "url": "http://music.163.com/#",
+      "category": "music",
+      "status": "restricted",
+      "needs_verification": true
+    },
+    {
+      "id": "pandown-621055",
+      "name": "pandown",
+      "url": "http://pandown.pro/tvbox/tvbox.json",
       "category": "tvbox_config",
-      "status": "reachable",
-      "needs_verification": false
-    },
-    {
-      "id": "ofind-2f1304",
-      "name": "ofind",
-      "url": "https://ofind.cn/juhe-subhub/merged-manual.json",
-      "category": "tvbox_config",
-      "status": "reachable",
-      "needs_verification": false
-    },
-    {
-      "id": "site-85bbcf",
-      "name": "大黄鸭影院",
-      "url": "https://dahuangya.cc/",
-      "category": "video_app",
-      "status": "reachable",
-      "needs_verification": false
-    },
-    {
-      "id": "video-82d0f7",
-      "name": "video",
-      "url": "http://video.nymaite.cn/h5",
-      "category": "video_app",
-      "status": "reachable",
-      "needs_verification": false
+      "status": "restricted",
+      "needs_verification": true
     }
   ]
 }

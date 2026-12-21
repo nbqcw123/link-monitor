@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:02:22.785619+00:00",
+  "generated_at": "2026-12-21T02:22:42.451072+00:00",
   "method": "github-search + readme-extract",
   "stats": {
     "queries": 10,
@@ -58,18 +58,6 @@
       "discovered_from": "z-libraryttg/dianyingwangzhan"
     },
     {
-      "name": "awesome-zhuiju-free",
-      "url": "https://zhuiju.me",
-      "category": "video_app",
-      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
-      "summary_short": "影视 App",
-      "tags": [
-        "影视 App",
-        "全网发现"
-      ],
-      "discovered_from": "laoma528/awesome-zhuiju-free"
-    },
-    {
       "name": "MettShortOverseas",
       "url": "https://product.nymaite.cn",
       "category": "video_app",
@@ -92,6 +80,18 @@
         "全网发现"
       ],
       "discovered_from": "helloqyg/MettShortOverseas"
+    },
+    {
+      "name": "awesome-zhuiju-free",
+      "url": "https://zhuiju.me",
+      "category": "video_app",
+      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
+      "summary_short": "影视 App",
+      "tags": [
+        "影视 App",
+        "全网发现"
+      ],
+      "discovered_from": "laoma528/awesome-zhuiju-free"
     },
     {
       "name": "zoe",
@@ -166,20 +166,20 @@
       "discovered_from": "zhuzhuyule/juhe-subhub"
     },
     {
-      "name": "tvbox",
-      "url": "https://6.180189.com",
+      "name": "ghfast",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/xinyicang/xinyi-box/main/xinyi.json",
       "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/tvbox）",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 xinyicang/xinyi-box）",
       "summary_short": "TVBox 配置",
       "tags": [
         "TVBox 配置",
         "全网发现"
       ],
-      "discovered_from": "smallniangao/tvbox"
+      "discovered_from": "xinyicang/xinyi-box"
     },
     {
-      "name": "6",
-      "url": "https://6.180189.com/?source=json",
+      "name": "tvbox",
+      "url": "https://6.180189.com",
       "category": "tvbox_config",
       "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/tvbox）",
       "summary_short": "TVBox 配置",
@@ -202,18 +202,6 @@
       "discovered_from": "fish2018/pansou"
     },
     {
-      "name": "sleele",
-      "url": "https://sleele.com/2021/06/25/docker-chinesesubfinder-中文字幕自动下载/",
-      "category": "subtitles",
-      "summary": "字幕工具 · 全网发现（来源仓库 ChineseSubFinder/ChineseSubFinder）",
-      "summary_short": "字幕工具",
-      "tags": [
-        "字幕工具",
-        "全网发现"
-      ],
-      "discovered_from": "ChineseSubFinder/ChineseSubFinder"
-    },
-    {
       "name": "bilibili-subtitle",
       "url": "https://www.bibijun.cc",
       "category": "subtitles",
@@ -224,6 +212,18 @@
         "全网发现"
       ],
       "discovered_from": "IndieKKY/bilibili-subtitle"
+    },
+    {
+      "name": "sleele",
+      "url": "https://sleele.com/2021/06/25/docker-chinesesubfinder-中文字幕自动下载/",
+      "category": "subtitles",
+      "summary": "字幕工具 · 全网发现（来源仓库 ChineseSubFinder/ChineseSubFinder）",
+      "summary_short": "字幕工具",
+      "tags": [
+        "字幕工具",
+        "全网发现"
+      ],
+      "discovered_from": "ChineseSubFinder/ChineseSubFinder"
     },
     {
       "name": "网易云音乐网页版",
