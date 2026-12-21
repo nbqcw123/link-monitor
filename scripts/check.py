@@ -6,10 +6,13 @@
 import os
 import json
 import math
+import re
 import ssl
+import hashlib
 import time
 import urllib.request
 import urllib.error
+from urllib.parse import urlsplit, urlunsplit, quote
 from datetime import datetime, timezone, timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
@@ -20,7 +23,8 @@ REPORT_PATH = os.path.join(ROOT, "reports", "availability.json")
 TIMEOUT = float(os.getenv("CHECK_TIMEOUT", "12"))
 WORKERS = int(os.getenv("CHECK_WORKERS", "6"))
 RETRIES = int(os.getenv("CHECK_RETRIES", "2"))
-UA = "link-monitor/1.0 (+self-hosted availability checker)"
+# 用常见浏览器 UA，降低被站点当成机器人直接拦截的概率
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 GH_TIMEOUT = float(os.getenv("GH_TIMEOUT", "10"))
 GH_WORKERS = int(os.getenv("GH_WORKERS", "4"))
 SKIP_AVAILABILITY = os.getenv("SKIP_AVAILABILITY") == "1"
@@ -30,6 +34,43 @@ SSL_CTX = ssl._create_unverified_context() if SSL_NO_VERIFY else None
 SCORE_KEYS = ("more", "speed", "clean", "stable", "ease")
 # 连续 N 天检测为 unreachable 且无需验证，则自动从资源清单删除
 MAX_FAIL_STREAK = int(os.getenv("MAX_FAIL_STREAK", "5"))
+
+
+def normalize_url(url):
+    """把中文域名/路径转成 urllib 可请求的 ASCII 形式，保留原始 URL 仅用于展示。"""
+    try:
+        parts = urlsplit(url)
+        if not parts.hostname:
+            return url
+        host = parts.hostname.encode("idna").decode("ascii")
+        port = parts.port
+        netloc = host + (":%d" % port if port else "")
+        path = quote(parts.path, safe="/%:@&=+$,;~!*'()")
+        query = quote(parts.query, safe="/?:@&=+$,;~!*'()")
+        return urlunsplit((parts.scheme, netloc, path, query, ""))
+    except Exception:
+        return url
+
+
+def solve_cdndefend_challenge(body):
+    """求解 cdndefend JS 质询，返回可放行的 Cookie；失败返回 None。"""
+    if "cdndefend" not in (body or "").lower():
+        return None
+    m = re.search(r"['\"]([0-9A-Fa-f]{32,})['\"]", body)
+    if not m:
+        return None
+    seed = m.group(1)
+    try:
+        index = int(seed[0], 16)
+    except ValueError:
+        return None
+    name_m = re.search(r"['\"]([A-Za-z0-9_]+_cookie=)['\"]", body)
+    name = (name_m.group(1) if name_m else "cdndefend_js_cookie=").rstrip("=")
+    for i in range(200000):
+        digest = hashlib.sha1((seed + str(i)).encode()).digest()
+        if digest[index] == 0xB0 and digest[index + 1] == 0x0B:
+            return {name: seed + str(i)}
+    return None
 
 
 def star_score(stars):
@@ -108,11 +149,17 @@ NEEDS_VERIFY_CODES = (401, 403, 405, 429, 451)
 # 命中这些特征说明站点还活着，只是要登录/过人机验证，绝不能判为"打不开"
 CHALLENGE_MARKERS = (
     "just a moment", "verifying you are human", "checking your browser",
+    "verifying your browser", "browser verification", "protected by cdndefend",
+    "cdndefend", "cdn defend", "anti-bot", "bot check",
     "cf-challenge", "cf-browser-verification", "challenge-platform",
     "enable javascript and cookies", "captcha", "turnstile",
     "access denied", "you have been blocked", "request rejected",
+    "attention required", "web server is down", "error 521", "error 523",
     "访问验证", "人机验证", "安全检查", "滑动验证", "请开启 javascript",
+    "正在验证", "验证浏览器", "请稍候", " anti bot",
 )
+# 非标准 HTTP 状态码（如 850）多见于 WAF 自定义拦截响应，不能当成站点死亡
+CDN_WAF_CODES = (520, 521, 522, 523, 524, 525, 526, 527, 850)
 LOGIN_MARKERS = ("sign in", "log in", "登录", "login", "身份验证")
 
 
@@ -130,17 +177,23 @@ def classify_response(code, final_url, body, source_url):
     """返回 (status, needs_verification, note)。需要验证一律归 restricted。
 
     关键：验证码/挑战页特征优先于状态码判断。部分站点（如套 WAF 的影视站）
-    会用 521/523 等非标准状态码返回一段 JS 验证码挑战，浏览器能正常过验证，
+    会用 521/523/850 等非标准状态码返回一段 JS 验证码挑战，浏览器能正常过验证，
     但状态码看着像"源站挂了"——这类必须判为需验证，不能误杀成打不开。
     """
     low = (body or "").lower()
     # 1) 验证码/挑战特征：无论状态码是多少，都说明站点活着、只是要过验证
     if any(m in low for m in CHALLENGE_MARKERS):
         return "restricted", True, "页面为验证/挑战页 (HTTP %s)" % code
-    # 2) 明确的需验证状态码
+    # 2) CDN/WAF 自定义状态码（Cloudflare 5xx、cdndefend 850 等）
+    if code in CDN_WAF_CODES:
+        return "restricted", True, "CDN/WAF 拦截 (HTTP %s)" % code
+    # 3) 非标准 HTTP 状态码，通常是 WAF 质询，不是源站故障
+    if code is not None and not (100 <= code < 600) and body:
+        return "restricted", True, "非标准状态码，疑似 WAF 质询 (HTTP %s)" % code
+    # 4) 明确的需验证状态码
     if code in NEEDS_VERIFY_CODES:
         return "restricted", True, "HTTP %s 需验证/权限" % code
-    # 3) 5xx 且带 WAF 质询 Cookie/JS 跳转特征（body 很短且含 captcha 字样）
+    # 5) 5xx 且带 WAF 质询 Cookie/JS 跳转特征（body 很短且含 captcha 字样）
     if code is not None and code >= 500 and body and len(body) < 4000:
         if "captcha" in low or "waf" in low or "challenge" in low:
             return "restricted", True, "WAF 验证拦截 (HTTP %s)" % code
@@ -165,19 +218,24 @@ def check_one(res):
     started = time.time()
     checked_at = datetime.now(timezone.utc).isoformat()
     last_err = None
-    for attempt in range(1, RETRIES + 1):
+    cookies = {}
+    request_url = normalize_url(res["url"])
+    for attempt in range(1, max(RETRIES, 2) + 1):
         try:
-            req = urllib.request.Request(
-                res["url"],
-                headers={"User-Agent": UA, "Accept": "text/html,application/json,*/*"},
-                method="GET",
-            )
+            headers = {
+                "User-Agent": UA,
+                "Accept": "text/html,application/xhtml+xml,application/json,*/*",
+                "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+            }
+            if cookies:
+                headers["Cookie"] = "; ".join("%s=%s" % kv for kv in cookies.items())
+            req = urllib.request.Request(request_url, headers=headers, method="GET")
             with urllib.request.urlopen(req, timeout=TIMEOUT, context=SSL_CTX) as resp:
                 code = resp.status
                 final = resp.geturl()
                 body = _read_body(resp)
             status, needs_verify, note = classify_response(code, final, body, res["url"])
-            if status == "unreachable" and code is not None and code >= 500 and attempt < RETRIES:
+            if status == "unreachable" and code is not None and code >= 500 and attempt < max(RETRIES, 2):
                 last_err = note
                 continue
             return _result(res, status, code, final, started, checked_at, attempt,
@@ -186,7 +244,14 @@ def check_one(res):
             code = e.code
             body = _read_body(e)
             status, needs_verify, note = classify_response(code, e.geturl(), body, res["url"])
-            if status != "unreachable" or attempt == RETRIES:
+            # cdndefend 的 JS 质询可以在 Python 里直接求解，求解后重试拿真实状态
+            if "cdndefend" in body.lower():
+                solved = solve_cdndefend_challenge(body)
+                if solved and attempt < max(RETRIES, 2):
+                    cookies.update(solved)
+                    last_err = note
+                    continue
+            if status != "unreachable" or attempt >= max(RETRIES, 2):
                 return _result(res, status, code, None, started, checked_at, attempt,
                                needs_verify, note, None)
             last_err = note
@@ -197,8 +262,10 @@ def check_one(res):
                 return _result(res, "restricted", None, None, started, checked_at, attempt,
                                True, "证书异常，需人工确认", str(reason or e)[:120])
             last_err = str(e)
-    return _result(res, "unreachable", None, None, started, checked_at, RETRIES,
-                   False, "网络错误", last_err)
+    # 超时、DNS 失败、代理异常可能是检测端网络问题，不能据此判定站点死亡；
+    # 归为需复核，避免误报并防止连续失败自动删除。
+    return _result(res, "restricted", None, None, started, checked_at, max(RETRIES, 2),
+                   True, "检测端网络异常，待复核", last_err)
 
 
 def _result(res, status, code, final, started, checked_at, attempt, needs_verify, note, error):
