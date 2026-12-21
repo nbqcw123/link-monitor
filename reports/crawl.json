@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-21T01:31:43.888132+00:00",
+  "sources": [
+    "https://raw.githubusercontent.com/laoma528/awesome-zhuiju-free/main/resources/resources.json"
+  ],
+  "source_errors": [],
+  "candidates": 10,
+  "added": 9,
+  "items": [
+    {
+      "id": "site-b7daaf",
+      "name": "多多影视",
+      "url": "https://dduotv01.top/",
+      "category": "online_video",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "mimi-0696d5",
+      "name": "Mimi",
+      "url": "https://github.com/yuxino/mimi",
+      "category": "subtitles",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "box-7a156a",
+      "name": "影视Box合集",
+      "url": "https://b.zhuiju.me/p/34",
+      "category": "player",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "101movies-ee9e83",
+      "name": "101Movies",
+      "url": "https://101movies.pages.dev/",
+      "category": "online_video",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "site-a3f312",
+      "name": "好片严选",
+      "url": "https://haopianwang.com",
+      "category": "online_video",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "cineflow-28fd5c",
+      "name": "CineFlow",
+      "url": "https://github.com/incldue/CineFlow",
+      "category": "open_source",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "site-b5cd44",
+      "name": "创享影视",
+      "url": "https://cxys1.top/",
+      "category": "online_video",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "4k-ad0a0e",
+      "name": "4k观影",
+      "url": "https://gy4k.top",
+      "category": "magnet_search",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "btgoogle-908eeb",
+      "name": "BtGoogle",
+      "url": "https://btgoogle.com/",
+      "category": "magnet_search",
+      "status": "reachable",
+      "needs_verification": false
+    }
+  ]
+}
