@@ -1,16 +1,25 @@
 {
-  "generated_at": "2026-12-21T06:58:32.419780+00:00",
+  "generated_at": "2026-12-22T07:21:58.588233+00:00",
   "sources": [
     "https://raw.githubusercontent.com/laoma528/awesome-zhuiju-free/main/resources/resources.json"
   ],
   "discover_enabled": true,
-  "discover_candidates": 0,
+  "discover_candidates": 1,
   "source_errors": [],
-  "candidates": 0,
-  "added": 0,
+  "candidates": 1,
+  "added": 1,
   "by_origin": {
-    "discovered": 0,
+    "discovered": 1,
     "seed": 0
   },
-  "items": []
+  "items": [
+    {
+      "id": "miosub-542e68",
+      "name": "MioSub",
+      "url": "https://miosub.app",
+      "category": "subtitles",
+      "status": "reachable",
+      "needs_verification": false
+    }
+  ]
 }
