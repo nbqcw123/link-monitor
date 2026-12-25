@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:07:29.091393+00:00",
+  "generated_at": "2026-12-25T07:28:29.136977+00:00",
   "method": "github-search + readme-extract",
   "stats": {
     "queries": 10,
@@ -58,18 +58,6 @@
       "discovered_from": "z-libraryttg/dianyingwangzhan"
     },
     {
-      "name": "awesome-zhuiju-free",
-      "url": "https://zhuiju.me",
-      "category": "video_app",
-      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
-      "summary_short": "影视 App",
-      "tags": [
-        "影视 App",
-        "全网发现"
-      ],
-      "discovered_from": "laoma528/awesome-zhuiju-free"
-    },
-    {
       "name": "MettShortOverseas",
       "url": "https://product.nymaite.cn",
       "category": "video_app",
@@ -92,6 +80,18 @@
         "全网发现"
       ],
       "discovered_from": "helloqyg/MettShortOverseas"
+    },
+    {
+      "name": "awesome-zhuiju-free",
+      "url": "https://zhuiju.me",
+      "category": "video_app",
+      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
+      "summary_short": "影视 App",
+      "tags": [
+        "影视 App",
+        "全网发现"
+      ],
+      "discovered_from": "laoma528/awesome-zhuiju-free"
     },
     {
       "name": "zoe",
