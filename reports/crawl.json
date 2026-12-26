@@ -1,16 +1,49 @@
 {
-  "generated_at": "2026-12-25T07:28:29.497229+00:00",
+  "generated_at": "2026-12-26T07:01:07.646403+00:00",
   "sources": [
     "https://raw.githubusercontent.com/laoma528/awesome-zhuiju-free/main/resources/resources.json"
   ],
   "discover_enabled": true,
-  "discover_candidates": 0,
+  "discover_candidates": 4,
   "source_errors": [],
-  "candidates": 0,
-  "added": 0,
+  "candidates": 5,
+  "added": 4,
   "by_origin": {
-    "discovered": 0,
+    "discovered": 4,
     "seed": 0
   },
-  "items": []
+  "items": [
+    {
+      "id": "gh-proxy-e2fb3a",
+      "name": "gh-proxy",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/refs/heads/main/wx.json",
+      "category": "tvbox_config",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "tvboxhome-04f8f9",
+      "name": "TVBoxHome",
+      "url": "https://8.180189.com",
+      "category": "tvbox_config",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "tvbox-eff74c",
+      "name": "tvbox",
+      "url": "http://tvbox.王二小放牛娃.top",
+      "category": "tvbox_config",
+      "status": "reachable",
+      "needs_verification": false
+    },
+    {
+      "id": "bilibili-subtitle-31c78a",
+      "name": "bilibili-subtitle",
+      "url": "https://www.bibijun.cc",
+      "category": "subtitles",
+      "status": "restricted",
+      "needs_verification": true
+    }
+  ]
 }
