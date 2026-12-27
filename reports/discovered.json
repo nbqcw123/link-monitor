@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T07:00:42.634570+00:00",
+  "generated_at": "2026-12-27T06:53:56.303011+00:00",
   "method": "github-search + readme-extract",
   "stats": {
     "queries": 10,
     "repos_seen": 70,
     "repos_scanned": 31,
     "links_extracted": 22,
-    "blocked": 267
+    "blocked": 268
   },
   "resources": [
     {
@@ -94,52 +94,28 @@
       "discovered_from": "helloqyg/MettShortOverseas"
     },
     {
-      "name": "ofind",
-      "url": "https://ofind.cn/juhe-subhub/merged.json",
+      "name": "tvbox",
+      "url": "https://zoe.im/tvbox/",
       "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 jiusanzhou/tvbox）",
       "summary_short": "TVBox 配置",
       "tags": [
         "TVBox 配置",
         "全网发现"
       ],
-      "discovered_from": "zhuzhuyule/juhe-subhub"
+      "discovered_from": "jiusanzhou/tvbox"
     },
     {
-      "name": "ofind",
-      "url": "https://ofind.cn/juhe-subhub/merged-manual.json",
+      "name": "zoe",
+      "url": "https://zoe.im/tvbox/tvbox.json",
       "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 jiusanzhou/tvbox）",
       "summary_short": "TVBox 配置",
       "tags": [
         "TVBox 配置",
         "全网发现"
       ],
-      "discovered_from": "zhuzhuyule/juhe-subhub"
-    },
-    {
-      "name": "clun",
-      "url": "https://clun.top/box.json",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "zhuzhuyule/juhe-subhub"
-    },
-    {
-      "name": "pandown",
-      "url": "http://pandown.pro/tvbox/tvbox.json",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "zhuzhuyule/juhe-subhub"
+      "discovered_from": "jiusanzhou/tvbox"
     },
     {
       "name": "TVBoxHome",
@@ -190,6 +166,30 @@
       "discovered_from": "smallniangao/TVBoxHome"
     },
     {
+      "name": "ofind",
+      "url": "https://ofind.cn/juhe-subhub/merged.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "ofind",
+      "url": "https://ofind.cn/juhe-subhub/merged-manual.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
       "name": "pansou",
       "url": "https://so.252035.xyz/",
       "category": "cloud_search",
@@ -202,18 +202,6 @@
       "discovered_from": "fish2018/pansou"
     },
     {
-      "name": "sleele",
-      "url": "https://sleele.com/2021/06/25/docker-chinesesubfinder-中文字幕自动下载/",
-      "category": "subtitles",
-      "summary": "字幕工具 · 全网发现（来源仓库 ChineseSubFinder/ChineseSubFinder）",
-      "summary_short": "字幕工具",
-      "tags": [
-        "字幕工具",
-        "全网发现"
-      ],
-      "discovered_from": "ChineseSubFinder/ChineseSubFinder"
-    },
-    {
       "name": "bilibili-subtitle",
       "url": "https://www.bibijun.cc",
       "category": "subtitles",
@@ -224,6 +212,18 @@
         "全网发现"
       ],
       "discovered_from": "IndieKKY/bilibili-subtitle"
+    },
+    {
+      "name": "sleele",
+      "url": "https://sleele.com/2021/06/25/docker-chinesesubfinder-中文字幕自动下载/",
+      "category": "subtitles",
+      "summary": "字幕工具 · 全网发现（来源仓库 ChineseSubFinder/ChineseSubFinder）",
+      "summary_short": "字幕工具",
+      "tags": [
+        "字幕工具",
+        "全网发现"
+      ],
+      "discovered_from": "ChineseSubFinder/ChineseSubFinder"
     },
     {
       "name": "网易云音乐网页版",
