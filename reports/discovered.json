@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T07:41:28.924658+00:00",
+  "generated_at": "2026-12-31T07:45:02.192185+00:00",
   "method": "github-search + readme-extract",
   "stats": {
     "queries": 10,
     "repos_seen": 70,
     "repos_scanned": 32,
     "links_extracted": 23,
-    "blocked": 286
+    "blocked": 291
   },
   "resources": [
     {
@@ -118,54 +118,6 @@
       "discovered_from": "jiusanzhou/tvbox"
     },
     {
-      "name": "ofind",
-      "url": "https://ofind.cn/juhe-subhub/merged.json",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "zhuzhuyule/juhe-subhub"
-    },
-    {
-      "name": "ofind",
-      "url": "https://ofind.cn/juhe-subhub/merged-manual.json",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "zhuzhuyule/juhe-subhub"
-    },
-    {
-      "name": "clun",
-      "url": "https://clun.top/box.json",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "zhuzhuyule/juhe-subhub"
-    },
-    {
-      "name": "pandown",
-      "url": "http://pandown.pro/tvbox/tvbox.json",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "zhuzhuyule/juhe-subhub"
-    },
-    {
       "name": "TVBoxHome",
       "url": "https://8.180189.com",
       "category": "tvbox_config",
@@ -190,6 +142,54 @@
       "discovered_from": "smallniangao/TVBoxHome"
     },
     {
+      "name": "gh-proxy",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/refs/heads/main/wx.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/TVBoxHome）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "smallniangao/TVBoxHome"
+    },
+    {
+      "name": "tvbox",
+      "url": "http://tvbox.王二小放牛娃.top",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/TVBoxHome）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "smallniangao/TVBoxHome"
+    },
+    {
+      "name": "ofind",
+      "url": "https://ofind.cn/juhe-subhub/merged.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "ofind",
+      "url": "https://ofind.cn/juhe-subhub/merged-manual.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
       "name": "pansou",
       "url": "https://so.252035.xyz/",
       "category": "cloud_search",
@@ -202,18 +202,6 @@
       "discovered_from": "fish2018/pansou"
     },
     {
-      "name": "bilibili-subtitle",
-      "url": "https://www.bibijun.cc",
-      "category": "subtitles",
-      "summary": "字幕工具 · 全网发现（来源仓库 IndieKKY/bilibili-subtitle）",
-      "summary_short": "字幕工具",
-      "tags": [
-        "字幕工具",
-        "全网发现"
-      ],
-      "discovered_from": "IndieKKY/bilibili-subtitle"
-    },
-    {
       "name": "sleele",
       "url": "https://sleele.com/2021/06/25/docker-chinesesubfinder-中文字幕自动下载/",
       "category": "subtitles",
@@ -224,6 +212,18 @@
         "全网发现"
       ],
       "discovered_from": "ChineseSubFinder/ChineseSubFinder"
+    },
+    {
+      "name": "bilibili-subtitle",
+      "url": "https://www.bibijun.cc",
+      "category": "subtitles",
+      "summary": "字幕工具 · 全网发现（来源仓库 IndieKKY/bilibili-subtitle）",
+      "summary_short": "字幕工具",
+      "tags": [
+        "字幕工具",
+        "全网发现"
+      ],
+      "discovered_from": "IndieKKY/bilibili-subtitle"
     },
     {
       "name": "MioSub",
