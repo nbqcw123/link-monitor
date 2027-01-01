@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:45:02.192185+00:00",
+  "generated_at": "2027-01-01T07:55:23.424104+00:00",
   "method": "github-search + readme-extract",
   "stats": {
     "queries": 10,
@@ -58,6 +58,18 @@
       "discovered_from": "z-libraryttg/dianyingwangzhan"
     },
     {
+      "name": "awesome-zhuiju-free",
+      "url": "https://zhuiju.me",
+      "category": "video_app",
+      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
+      "summary_short": "影视 App",
+      "tags": [
+        "影视 App",
+        "全网发现"
+      ],
+      "discovered_from": "laoma528/awesome-zhuiju-free"
+    },
+    {
       "name": "MettShortOverseas",
       "url": "https://product.nymaite.cn",
       "category": "video_app",
@@ -80,18 +92,6 @@
         "全网发现"
       ],
       "discovered_from": "helloqyg/MettShortOverseas"
-    },
-    {
-      "name": "awesome-zhuiju-free",
-      "url": "https://zhuiju.me",
-      "category": "video_app",
-      "summary": "影视 App · 全网发现（来源仓库 laoma528/awesome-zhuiju-free）",
-      "summary_short": "影视 App",
-      "tags": [
-        "影视 App",
-        "全网发现"
-      ],
-      "discovered_from": "laoma528/awesome-zhuiju-free"
     },
     {
       "name": "tvbox",
@@ -118,54 +118,6 @@
       "discovered_from": "jiusanzhou/tvbox"
     },
     {
-      "name": "TVBoxHome",
-      "url": "https://8.180189.com",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/TVBoxHome）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "smallniangao/TVBoxHome"
-    },
-    {
-      "name": "6",
-      "url": "https://6.180189.com/?source=json",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/TVBoxHome）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "smallniangao/TVBoxHome"
-    },
-    {
-      "name": "gh-proxy",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/refs/heads/main/wx.json",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/TVBoxHome）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "smallniangao/TVBoxHome"
-    },
-    {
-      "name": "tvbox",
-      "url": "http://tvbox.王二小放牛娃.top",
-      "category": "tvbox_config",
-      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/TVBoxHome）",
-      "summary_short": "TVBox 配置",
-      "tags": [
-        "TVBox 配置",
-        "全网发现"
-      ],
-      "discovered_from": "smallniangao/TVBoxHome"
-    },
-    {
       "name": "ofind",
       "url": "https://ofind.cn/juhe-subhub/merged.json",
       "category": "tvbox_config",
@@ -188,6 +140,54 @@
         "全网发现"
       ],
       "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "clun",
+      "url": "https://clun.top/box.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "pandown",
+      "url": "http://pandown.pro/tvbox/tvbox.json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 zhuzhuyule/juhe-subhub）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "zhuzhuyule/juhe-subhub"
+    },
+    {
+      "name": "TVBoxHome",
+      "url": "https://8.180189.com",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/TVBoxHome）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "smallniangao/TVBoxHome"
+    },
+    {
+      "name": "6",
+      "url": "https://6.180189.com/?source=json",
+      "category": "tvbox_config",
+      "summary": "TVBox 配置 · 全网发现（来源仓库 smallniangao/TVBoxHome）",
+      "summary_short": "TVBox 配置",
+      "tags": [
+        "TVBox 配置",
+        "全网发现"
+      ],
+      "discovered_from": "smallniangao/TVBoxHome"
     },
     {
       "name": "pansou",
